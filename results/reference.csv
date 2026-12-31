@@ -1,0 +1,145 @@
+cleaning,level,seed,method,real_cost,reference_cost,no_plan_below
+0,comfortable,501,Rough capacity,377780,377780,377780
+0,comfortable,501,Safety factor,377780,377780,377780
+0,comfortable,501,"Learned, line",377780,377780,377780
+0,comfortable,501,"Learned, line + colors",377780,377780,377780
+0,comfortable,502,Rough capacity,380610,380610,380610
+0,comfortable,502,Safety factor,380610,380610,380610
+0,comfortable,502,"Learned, line",380610,380610,380610
+0,comfortable,502,"Learned, line + colors",380610,380610,380610
+0,comfortable,503,Rough capacity,380130,380130,380130
+0,comfortable,503,Safety factor,380130,380130,380130
+0,comfortable,503,"Learned, line",380130,380130,380130
+0,comfortable,503,"Learned, line + colors",380130,380130,380130
+0,tight,501,Rough capacity,485590,485590,485590
+0,tight,501,Safety factor,485590,485590,485590
+0,tight,501,"Learned, line",485590,485590,485590
+0,tight,501,"Learned, line + colors",485590,485590,485590
+0,tight,502,Rough capacity,489990,489450,489450
+0,tight,502,Safety factor,489990,489450,489450
+0,tight,502,"Learned, line",489990,489450,489450
+0,tight,502,"Learned, line + colors",489990,489450,489450
+0,tight,503,Rough capacity,495524,489153,489129
+0,tight,503,Safety factor,490580,489153,489129
+0,tight,503,"Learned, line",493123,489153,489129
+0,tight,503,"Learned, line + colors",493991,489153,489129
+0,overloaded,501,Rough capacity,622635,620977,620905
+0,overloaded,501,Safety factor,629265,620977,620905
+0,overloaded,501,"Learned, line",625096,620977,620905
+0,overloaded,501,"Learned, line + colors",626780,620977,620905
+0,overloaded,502,Rough capacity,629870,628790,628790
+0,overloaded,502,Safety factor,635850,628790,628790
+0,overloaded,502,"Learned, line",631555,628790,628790
+0,overloaded,502,"Learned, line + colors",632906,628790,628790
+0,overloaded,503,Rough capacity,615146,608097,607882
+0,overloaded,503,Safety factor,615750,608097,607882
+0,overloaded,503,"Learned, line",615461,608097,607882
+0,overloaded,503,"Learned, line + colors",613717,608097,607882
+0.5,comfortable,501,Rough capacity,377780,377780,377780
+0.5,comfortable,501,Safety factor,377780,377780,377780
+0.5,comfortable,501,"Learned, line",377780,377780,377780
+0.5,comfortable,501,"Learned, line + colors",377780,377780,377780
+0.5,comfortable,502,Rough capacity,380610,380610,380610
+0.5,comfortable,502,Safety factor,380610,380610,380610
+0.5,comfortable,502,"Learned, line",380610,380610,380610
+0.5,comfortable,502,"Learned, line + colors",380610,380610,380610
+0.5,comfortable,503,Rough capacity,380130,380130,380130
+0.5,comfortable,503,Safety factor,380130,380130,380130
+0.5,comfortable,503,"Learned, line",380130,380130,380130
+0.5,comfortable,503,"Learned, line + colors",380130,380130,380130
+0.5,tight,501,Rough capacity,522420,510054,488339
+0.5,tight,501,Safety factor,511610,510054,488339
+0.5,tight,501,"Learned, line",524491,510054,488339
+0.5,tight,501,"Learned, line + colors",516965,510054,488339
+0.5,tight,502,Rough capacity,574580,510962,492918
+0.5,tight,502,Safety factor,560680,510962,492918
+0.5,tight,502,"Learned, line",532157,510962,492918
+0.5,tight,502,"Learned, line + colors",516405,510962,492918
+0.5,tight,503,Rough capacity,545941,501469,489900
+0.5,tight,503,Safety factor,513824,501469,489900
+0.5,tight,503,"Learned, line",515531,501469,489900
+0.5,tight,503,"Learned, line + colors",511004,501469,489900
+0.5,overloaded,501,Rough capacity,707655,663475,640871
+0.5,overloaded,501,Safety factor,721805,663475,640871
+0.5,overloaded,501,"Learned, line",697218,663475,640871
+0.5,overloaded,501,"Learned, line + colors",670019,663475,640871
+0.5,overloaded,502,Rough capacity,695110,669247,645178
+0.5,overloaded,502,Safety factor,714430,669247,645178
+0.5,overloaded,502,"Learned, line",704038,669247,645178
+0.5,overloaded,502,"Learned, line + colors",676165,669247,645178
+0.5,overloaded,503,Rough capacity,694042,652311,631568
+0.5,overloaded,503,Safety factor,672650,652311,631568
+0.5,overloaded,503,"Learned, line",681626,652311,631568
+0.5,overloaded,503,"Learned, line + colors",659250,652311,631568
+1,comfortable,501,Rough capacity,377780,377780,377780
+1,comfortable,501,Safety factor,377780,377780,377780
+1,comfortable,501,"Learned, line",377780,377780,377780
+1,comfortable,501,"Learned, line + colors",377780,377780,377780
+1,comfortable,502,Rough capacity,380610,380610,380610
+1,comfortable,502,Safety factor,380610,380610,380610
+1,comfortable,502,"Learned, line",380610,380610,380610
+1,comfortable,502,"Learned, line + colors",380610,380610,380610
+1,comfortable,503,Rough capacity,380970,380170,380130
+1,comfortable,503,Safety factor,380970,380170,380130
+1,comfortable,503,"Learned, line",380970,380170,380130
+1,comfortable,503,"Learned, line + colors",380970,380170,380130
+1,tight,501,Rough capacity,539480,512277,502377
+1,tight,501,Safety factor,539480,512277,502377
+1,tight,501,"Learned, line",544127,512277,502377
+1,tight,501,"Learned, line + colors",516039,512277,502377
+1,tight,502,Rough capacity,526020,516504,507242
+1,tight,502,Safety factor,526020,516504,507242
+1,tight,502,"Learned, line",526020,516504,507242
+1,tight,502,"Learned, line + colors",520151,516504,507242
+1,tight,503,Rough capacity,521799,513962,499895
+1,tight,503,Safety factor,521799,513962,499895
+1,tight,503,"Learned, line",515120,513962,499895
+1,tight,503,"Learned, line + colors",519394,513962,499895
+1,overloaded,501,Rough capacity,684535,669194,658645
+1,overloaded,501,Safety factor,684535,669194,658645
+1,overloaded,501,"Learned, line",691635,669194,658645
+1,overloaded,501,"Learned, line + colors",670993,669194,658645
+1,overloaded,502,Rough capacity,688230,677490,662713
+1,overloaded,502,Safety factor,688230,677490,662713
+1,overloaded,502,"Learned, line",707270,677490,662713
+1,overloaded,502,"Learned, line + colors",679764,677490,662713
+1,overloaded,503,Rough capacity,681826,661559,647174
+1,overloaded,503,Safety factor,681826,661559,647174
+1,overloaded,503,"Learned, line",673510,661559,647174
+1,overloaded,503,"Learned, line + colors",663852,661559,647174
+2,comfortable,501,Rough capacity,393330,383398,377780
+2,comfortable,501,Safety factor,393330,383398,377780
+2,comfortable,501,"Learned, line",393330,383398,377780
+2,comfortable,501,"Learned, line + colors",393330,383398,377780
+2,comfortable,502,Rough capacity,409225,401219,380626
+2,comfortable,502,Safety factor,409225,401219,380626
+2,comfortable,502,"Learned, line",409225,401219,380626
+2,comfortable,502,"Learned, line + colors",409225,401219,380626
+2,comfortable,503,Rough capacity,396355,392404,380317
+2,comfortable,503,Safety factor,396355,392404,380317
+2,comfortable,503,"Learned, line",396355,392404,380317
+2,comfortable,503,"Learned, line + colors",402624,392404,380317
+2,tight,501,Rough capacity,580795,541786,531268
+2,tight,501,Safety factor,580795,541786,531268
+2,tight,501,"Learned, line",613031,541786,531268
+2,tight,501,"Learned, line + colors",543920,541786,531268
+2,tight,502,Rough capacity,565540,545624,535206
+2,tight,502,Safety factor,565540,545624,535206
+2,tight,502,"Learned, line",607551,545624,535206
+2,tight,502,"Learned, line + colors",547177,545624,535206
+2,tight,503,Rough capacity,585990,536663,528043
+2,tight,503,Safety factor,585990,536663,528043
+2,tight,503,"Learned, line",582922,536663,528043
+2,tight,503,"Learned, line + colors",538078,536663,528043
+2,overloaded,501,Rough capacity,719735,693364,682903
+2,overloaded,501,Safety factor,719735,693364,682903
+2,overloaded,501,"Learned, line",795498,693364,682903
+2,overloaded,501,"Learned, line + colors",694023,693364,682903
+2,overloaded,502,Rough capacity,719010,700039,688153
+2,overloaded,502,Safety factor,719010,700039,688153
+2,overloaded,502,"Learned, line",767565,700039,688153
+2,overloaded,502,"Learned, line + colors",700390,700039,688153
+2,overloaded,503,Rough capacity,719250,683453,673535
+2,overloaded,503,Safety factor,719250,683453,673535
+2,overloaded,503,"Learned, line",762070,683453,673535
+2,overloaded,503,"Learned, line + colors",683497,683453,673535

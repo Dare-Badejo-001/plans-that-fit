@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it and the paper it builds on.
+type: software
+title: Plans that fit
+abstract: >-
+  Learns what a shop floor can deliver, builds that limit into the production plan, and compares it
+  with a tuned safety factor on an invented plant.
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Badejo
+    given-names: Oluwadare
+references:
+  - type: article
+    title: >-
+      Integrating tactical planning, operational planning and scheduling using data-driven
+      feasibility analysis
+    authors:
+      - family-names: Badejo
+        given-names: Oluwadare
+      - family-names: Ierapetritou
+        given-names: Marianthi G.
+    journal: Computers & Chemical Engineering
+    volume: 161
+    start: "107759"
+    year: 2022
+    doi: 10.1016/j.compchemeng.2022.107759
+  - type: article
+    title: Data-driven feasibility analysis for the integration of planning and scheduling problems
+    authors:
+      - family-names: Dias
+        given-names: L. S.
+      - family-names: Ierapetritou
+        given-names: Marianthi G.
+    journal: Optimization and Engineering
+    volume: 20
+    start: 1029
+    end: 1066
+    year: 2019
+    doi: 10.1007/s11081-019-09459-w

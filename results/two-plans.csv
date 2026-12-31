@@ -1,0 +1,97 @@
+seed,method,week,product,planned,made
+409,Safety factor,1,White,45400.0,45400.0
+409,Safety factor,1,Yellow,14200.0,12000.0
+409,Safety factor,1,Blue,24500.0,24000.0
+409,Safety factor,1,Charcoal,19900.0,19900.0
+409,Safety factor,2,White,47200.0,42000.0
+409,Safety factor,2,Yellow,18300.0,16000.0
+409,Safety factor,2,Blue,26200.0,24000.0
+409,Safety factor,2,Charcoal,20500.0,20000.0
+409,Safety factor,3,White,52600.0,50000.0
+409,Safety factor,3,Yellow,13000.0,12000.0
+409,Safety factor,3,Blue,21400.0,20000.0
+409,Safety factor,3,Charcoal,20200.0,20000.0
+409,Safety factor,4,White,46900.0,46000.0
+409,Safety factor,4,Yellow,17700.0,16000.0
+409,Safety factor,4,Blue,24900.0,24000.0
+409,Safety factor,4,Charcoal,17300.0,16000.0
+409,Safety factor,5,White,33600.0,33600.0
+409,Safety factor,5,Yellow,13700.0,13700.0
+409,Safety factor,5,Blue,22100.0,22100.0
+409,Safety factor,5,Charcoal,14600.0,14600.0
+409,Safety factor,6,White,29200.0,21000.0
+409,Safety factor,6,Yellow,16700.0,16000.0
+409,Safety factor,6,Blue,31800.0,31800.0
+409,Safety factor,6,Charcoal,21400.0,20000.0
+409,Safety factor,7,White,43100.0,34000.0
+409,Safety factor,7,Yellow,13800.0,12000.0
+409,Safety factor,7,Blue,32700.0,32000.0
+409,Safety factor,7,Charcoal,23700.0,23700.0
+409,Safety factor,8,White,32500.0,26000.0
+409,Safety factor,8,Yellow,20800.0,18000.0
+409,Safety factor,8,Blue,28000.0,28000.0
+409,Safety factor,8,Charcoal,21600.0,21600.0
+409,Safety factor,9,White,35000.0,26000.0
+409,Safety factor,9,Yellow,21900.0,20000.0
+409,Safety factor,9,Blue,32800.0,32000.0
+409,Safety factor,9,Charcoal,26000.0,24000.0
+409,Safety factor,10,White,40300.0,34000.0
+409,Safety factor,10,Yellow,21300.0,20000.0
+409,Safety factor,10,Blue,34700.0,32000.0
+409,Safety factor,10,Charcoal,16600.0,16000.0
+409,Safety factor,11,White,45700.0,45700.0
+409,Safety factor,11,Yellow,15500.0,0.0
+409,Safety factor,11,Blue,31200.0,31200.0
+409,Safety factor,11,Charcoal,25500.0,25500.0
+409,Safety factor,12,White,52200.0,38000.0
+409,Safety factor,12,Yellow,18000.0,16000.0
+409,Safety factor,12,Blue,28300.0,28000.0
+409,Safety factor,12,Charcoal,21500.0,20000.0
+409,"Learned, line + colors",1,White,45400.0,45400.0
+409,"Learned, line + colors",1,Yellow,0.0,0.0
+409,"Learned, line + colors",1,Blue,24500.0,24000.0
+409,"Learned, line + colors",1,Charcoal,37300.4,36000.0
+409,"Learned, line + colors",2,White,47200.0,46000.0
+409,"Learned, line + colors",2,Yellow,34351.7,32000.0
+409,"Learned, line + colors",2,Blue,26200.0,26200.0
+409,"Learned, line + colors",2,Charcoal,0.0,0.0
+409,"Learned, line + colors",3,White,52600.0,52600.0
+409,"Learned, line + colors",3,Yellow,0.0,0.0
+409,"Learned, line + colors",3,Blue,21400.0,20000.0
+409,"Learned, line + colors",3,Charcoal,33232.7,32000.0
+409,"Learned, line + colors",4,White,42050.5,42000.0
+409,"Learned, line + colors",4,Yellow,40717.0,40000.0
+409,"Learned, line + colors",4,Blue,24900.0,24000.0
+409,"Learned, line + colors",4,Charcoal,0.0,0.0
+409,"Learned, line + colors",5,White,63251.7,62000.0
+409,"Learned, line + colors",5,Yellow,0.0,0.0
+409,"Learned, line + colors",5,Blue,22100.0,22100.0
+409,"Learned, line + colors",5,Charcoal,21966.8,20000.0
+409,"Learned, line + colors",6,White,0.0,0.0
+409,"Learned, line + colors",6,Yellow,32331.3,30000.0
+409,"Learned, line + colors",6,Blue,31800.0,31800.0
+409,"Learned, line + colors",6,Charcoal,45100.0,44000.0
+409,"Learned, line + colors",7,White,52534.4,50000.0
+409,"Learned, line + colors",7,Yellow,0.0,0.0
+409,"Learned, line + colors",7,Blue,60700.0,60000.0
+409,"Learned, line + colors",7,Charcoal,0.0,0.0
+409,"Learned, line + colors",8,White,62463.3,62000.0
+409,"Learned, line + colors",8,Yellow,23518.3,23518.3
+409,"Learned, line + colors",8,Blue,0.0,0.0
+409,"Learned, line + colors",8,Charcoal,21600.0,20000.0
+409,"Learned, line + colors",9,White,0.0,0.0
+409,"Learned, line + colors",9,Yellow,33830.1,33830.1
+409,"Learned, line + colors",9,Blue,32800.0,32000.0
+409,"Learned, line + colors",9,Charcoal,42600.0,40000.0
+409,"Learned, line + colors",10,White,40300.0,38000.0
+409,"Learned, line + colors",10,Yellow,32769.4,32000.0
+409,"Learned, line + colors",10,Blue,34700.0,34700.0
+409,"Learned, line + colors",10,Charcoal,0.0,0.0
+409,"Learned, line + colors",11,White,45700.0,45700.0
+409,"Learned, line + colors",11,Yellow,0.0,0.0
+409,"Learned, line + colors",11,Blue,36086.1,36000.0
+409,"Learned, line + colors",11,Charcoal,25500.0,24000.0
+409,"Learned, line + colors",12,White,49888.0,49000.0
+409,"Learned, line + colors",12,Yellow,7382.2,7382.2
+409,"Learned, line + colors",12,Blue,23413.9,23413.9
+409,"Learned, line + colors",12,Charcoal,21500.0,20000.0

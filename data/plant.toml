@@ -1,0 +1,48 @@
+# An invented paint maker. Nothing here comes from a real company, plant or dataset.
+# Amounts are in liters and times are in hours.
+
+name = "Small paint maker"
+week_hours = 120        # five days of 24 hours
+step_hours = 2          # every time below must be a whole number of steps
+tank_liters = 6000      # one holding tank per color, between mixing and filling
+
+# make: cost of making one liter
+# hold: cost of keeping one liter in stock for a week
+# late: cost of delivering one liter a week late
+[products]
+White    = { make = 1.00, hold = 0.02, late = 0.50 }
+Yellow   = { make = 1.10, hold = 0.02, late = 0.55 }
+Blue     = { make = 1.20, hold = 0.02, late = 0.60 }
+Charcoal = { make = 1.30, hold = 0.03, late = 0.60 }
+
+# job:   "mix" fills a holding tank, "fill" empties it into cans
+# hours: time for one batch of any size and color
+[machines]
+"Large mixer"  = { job = "mix",  hours = 6, smallest = 2000, largest = 5000 }
+"Small mixer"  = { job = "mix",  hours = 4, smallest = 500,  largest = 2000 }
+"Filling line" = { job = "fill", hours = 4, smallest = 500,  largest = 4000 }
+
+# Hours of cleaning when a machine changes color. Row: color before. Column: color after.
+# The same times apply to every machine. Going from dark to light takes longest.
+[cleaning]
+White    = { White = 0, Yellow = 4, Blue = 4, Charcoal = 4 }
+Yellow   = { White = 6, Yellow = 0, Blue = 4, Charcoal = 4 }
+Blue     = { White = 8, Yellow = 6, Blue = 0, Charcoal = 4 }
+Charcoal = { White = 8, Yellow = 8, Blue = 6, Charcoal = 0 }
+
+# Demand is drawn at random around these. Shares are of total liters and add up to 1.
+[demand]
+swing = 0.15            # how far demand rises and falls over the plan
+noise = 0.15            # how much single weeks jump around
+
+[demand.share]
+White = 0.40
+Yellow = 0.15
+Blue = 0.25
+Charcoal = 0.20
+
+# Total demand compared with rough capacity (machine hours, ignoring cleaning)
+[demand.levels]
+comfortable = 0.70
+tight = 0.90
+overloaded = 1.05
