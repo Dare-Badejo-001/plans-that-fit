@@ -140,6 +140,8 @@ Run on December 31, 2026, in 5 hours 24 minutes. Every number comes from `result
 
 **In short.** With tight or overloaded demand, the limit that knows which colors are made gave cheaper plans than a tuned safety factor in all 10 test sets, whenever machines need cleaning. The plain learned line did not. With comfortable demand, or no cleaning, learning a limit gained nothing worth having.
 
+The tables below are from this first run. A full repeat changed the half cleaning rows, see [Does it repeat?](#does-it-repeat)
+
 Real cost against the tuned safety factor, middle of 10 test sets. In brackets, the same if every doubt about shortfalls goes against the method:
 
 | Demand | Cleaning time | Rough capacity | Learned, line | Learned, line + colors |
@@ -208,7 +210,23 @@ The reference is the best found in 10 minutes, starting from the best other plan
 
 - Running tuning and the test again from the saved answers gave identical tables.
 - We solved 100 saved weeks again from nothing. All 100 got the same answer. In 6 the shortfall differed, by up to 6,500 liters, and 5 of those 6 were smaller the second time.
-- The whole night has not been repeated from nothing.
+- We also repeated the whole experiment from nothing, training answers included (`results/repeat/`).
+
+**What the full repeat showed**
+
+- 2 of the 12,000 training answers differ. Neither went from possible to impossible or back.
+- The same setting was picked everywhere but one. At half cleaning, safety factors of 85% and 100% were almost tied on tuning cost: 18.74 against 18.75 million in the first run, and 18.78 against 18.76 in the second. So the first run picked 85% and the second 100%.
+- That changes what every method is compared with at half cleaning. For line + colors:
+
+| Demand, half cleaning | First run | Repeat |
+|---|---|---|
+| Tight | -12.6% (-6.7%) | -18.4% (-3.0%) |
+| Overloaded | -16.0% (-9.6%) | -14.9% (-1.8%) |
+
+- Line + colors was again cheaper in all 10 sets, in all six cases with high demand and cleaning. If every doubt goes against it, it was still cheaper in 59 of those 60 comparisons, against 60 in the first run.
+- At standard and double cleaning, its results did not change. The plain line moved by less than 1 point there.
+- The learned limits came out identical. The reference costs moved by 0.3% at most, and line + colors was again within 0.2% to 1.0% of them wherever there is cleaning. At half cleaning, the safety factor's gap went from 4.9% to 6.5%.
+- Other tests ran on the same computer during the repeat. That may explain some timing differences, but a tie this close can tip either way.
 
 ## Changes to this plan
 

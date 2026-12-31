@@ -14,14 +14,16 @@ There is another way: solve many small schedules, learn which weeks are possible
 
 ## What we found
 
-**When demand is high and machines need cleaning, a limit that knows which colors are made cut real cost by 11% to 23%.** That held in all 10 test sets, in every such case. If every doubt about the schedules goes against it, the middle saving is still 7% to 17%.
+**When demand is high and machines need cleaning, a limit that knows which colors are made cut real cost by 11% to 23%.** That held in all 10 test sets, in every such case. If every doubt about the schedules goes against it, the middle saving is still 2% to 17%.
 
 **Otherwise it is not worth the trouble.**
 
 - With comfortable demand, or with no cleaning, there is almost nothing to gain.
-- A simpler learned limit, which sees only total liters, is no better than a safety factor. It is up to 16% worse when cleaning takes twice as long.
+- A simpler learned limit, which sees only total liters, is no better than a safety factor. It is up to 17% worse when cleaning takes twice as long.
 
 ![Real cost against a tuned safety factor, for three levels of demand and four cleaning times. The learned limit with colors is 11% to 23% cheaper at tight and overloaded demand whenever there is cleaning. All methods are about equal at comfortable demand and with no cleaning.](results/comparison.png)
+
+**We ran the whole experiment twice.** The ranges above cover both runs. The one real difference was at half the usual cleaning time, where safety factors of 85% and 100% cost almost the same and each run picked a different one. With tight demand, that moved the saving there from 13% to 18%. If every doubt goes against it, the saving there fell from 7% to 3% with tight demand, and from 10% to 2% with overloaded demand. The chart and the figures below are from the first run.
 
 **Cheaper did not mean that the plan held.** With high demand and standard or double cleaning time, the cheapest plans missed their targets in more than 8 weeks out of 10, whichever method made them. Asking for slightly too much costs less than leaving machines idle. That is also why the best safety factor there turned out to be 100%, which is no safety at all.
 
